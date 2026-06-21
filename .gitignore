@@ -1,0 +1,12 @@
+# Ejecutables compilados
+*.exe
+*.out
+*.o
+*.obj
+
+# Carpeta de build si la usas
+build/
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
